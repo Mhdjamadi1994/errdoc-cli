@@ -3,5 +3,5 @@
 click==8.5.0
 rich==15.0.0
 markdown-it-py==4.2.0
-pygments==2.21.0
+pygments==2.21.1
 mdurl==0.1.2
